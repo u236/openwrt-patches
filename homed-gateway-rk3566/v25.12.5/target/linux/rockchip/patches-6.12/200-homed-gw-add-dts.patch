@@ -876,7 +876,7 @@
 +
 +&i2c1 {
 +	pinctrl-names = "default";
-+	pinctrl-0 = <&i2c2m1_xfer>;
++	pinctrl-0 = <&i2c1_xfer>;
 +	status = "okay";
 +
 +	w1: w1@18 {
