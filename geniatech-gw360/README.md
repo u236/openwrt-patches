@@ -3,8 +3,8 @@
 $ git clone https://github.com/u236/openwrt-patches.git
 $ git clone https://github.com/openwrt/openwrt.git
 $ cd openwrt
-$ git checkout v24.10.0
-$ cp -rT ../openwrt-patches/geniatech-gw360/v24.10.0 .
+$ git checkout v25.12.5
+$ cp -rT ../openwrt-patches/geniatech-gw360/v25.12.5 .
 ```
 
 ### 2. Update feeds:
@@ -29,7 +29,7 @@ Configure built-in kernel modules:
 <*> Kernel Modules > Wireless Drivers > kmod-mt7601u
 ```
 
-Configure built-in packakes (optional):
+Configure built-in packages (optional):
 ```
 <*> LuCI > Collections > luci
 <*> Network > WirelessAPD > wpad
