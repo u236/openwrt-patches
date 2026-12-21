@@ -25,11 +25,11 @@ Select target profile:
 
 Configure built-in kernel modules:
 ```
-<*> Kernel Modules > USB support > kmod-usb-serial-pl2303
-<*> Kernel Modules > USB support > kmod-usb2
+<*> Kernel Modules > USB Support > kmod-usb-serial-pl2303
+<*> Kernel Modules > USB Support > kmod-usb2
 ```
 
-Configure built-in packakes (optional):
+Configure built-in packages:
 ```
 <*> LuCI > Collections > luci
 <*> Network > WirelessAPD > wpad
