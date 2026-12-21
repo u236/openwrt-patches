@@ -25,6 +25,7 @@ Select target profile:
 
 Configure built-in kernel modules:
 ```
+<*> Kernel Modules > Bluetooth Support > kmod-bluetooth
 <*> Kernel Modules > Other modules > kmod-rtc-ds1307
 <*> Kernel Modules > Wireless Drivers > kmod-mt7601u
 ```
@@ -33,6 +34,7 @@ Configure built-in packages (optional):
 ```
 <*> LuCI > Collections > luci
 <*> Network > WirelessAPD > wpad
+<*> Utilities > bluez-daemon
 <*> Utilities > mc
     ...
     Something else
