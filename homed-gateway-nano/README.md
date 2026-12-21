@@ -32,7 +32,7 @@ Configure built-in kernel modules:
 <*> Kernel Modules > Wireless Drivers > kmod-mt7601u
 ```
 
-Configure built-in packakes (optional):
+Configure built-in packages:
 ```
 <*> LuCI > Collections > luci
 <*> Network > WirelessAPD > wpad
